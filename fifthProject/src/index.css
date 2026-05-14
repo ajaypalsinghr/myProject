@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* Default Light Mode */
+:root {
+  --main-bg: #ffffff;
+  --main-text: #111827;
+  --card-bg: #f3f4f6;
+}
+
+/* Dark Mode (.dark class lagne par) */
+.dark {
+  --main-bg: #111827; /* Gray-900 */
+  --main-text: #ffffff;
+  --card-bg: #1f2937; /* Gray-800 */
+}
+
+/* Body par apply karein */
+body {
+  background-color: var(--main-bg);
+  color: var(--main-text);
+  transition: background 0.3s ease, color 0.3s ease;
+}
